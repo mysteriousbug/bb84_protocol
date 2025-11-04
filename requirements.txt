@@ -4,4 +4,3 @@ pandas
 plotly
 qiskit
 qiskit_aer
-time
